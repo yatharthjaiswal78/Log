@@ -1,0 +1,6 @@
+{
+  "name": "Warehousing & Fulfillment Platform",
+  "description": "White-label Warehousing and Fulfillment Management Platform. Includes role-based access control (Admin, Warehouse Staff, Customer), platform-generated AWB tracking, courier integrations, and billing visibility controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
